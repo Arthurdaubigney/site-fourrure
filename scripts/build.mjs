@@ -1,7 +1,7 @@
 import { execSync } from 'node:child_process';
 import { rmSync, mkdirSync, cpSync, readFileSync, writeFileSync } from 'node:fs';
 
-const SITE_URL = (process.env.SITE_URL || 'https://site-fourrure.vercel.app').replace(/\/$/, '');
+const SITE_URL = (process.env.SITE_URL || 'https://www.maison-peltra.fr').replace(/\/$/, '');
 const FAQ = JSON.parse(readFileSync('src/data/faq.json', 'utf8'));
 const FAQ_SETS = {
   home: ['etat', 'gratuit', 'types', 'france', 'form', 'conf'],
